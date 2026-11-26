@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A complete digital learning experience from EMicroLearn.">
+  <title>EMicroLearn — Learn, Explore, Evolve</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="EMicroLearn home"><img src="assets/emicrolearn_logo.png" alt="EMicroLearn"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#why" data-en="About Us" data-ar="من نحن">About Us</a>
+      <a href="#services" data-en="Services" data-ar="خدماتنا">Services</a>
+      <a href="#articles" data-en="Articles" data-ar="المقالات">Articles</a>
+      <a href="#partners" data-en="Partners" data-ar="شركاؤنا">Partners</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+      <button class="language-button" id="languageButton" aria-label="Switch language"><span class="globe">◎</span><span id="languageLabel">EN</span><span class="chevron">⌄</span></button>
+      <a class="button button-small" href="#contact"><span class="user-icon">♙</span><span data-en="Login" data-ar="دخول">Login</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="Featured learning experience">
+      <div class="hero-decor decor-left"></div><div class="hero-decor decor-right"></div>
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroEyebrow">Educational Technology Platform</span>
+        <h1 id="heroTitle">Learn. Explore.<br><em>Evolve.</em></h1>
+        <p id="heroDescription">A comprehensive digital learning experience that combines interactive content, language learning, live lessons, and rich educational resources for students, teachers, and institutions.</p>
+        <div class="hero-buttons"><a class="button" href="#services" id="heroCta">Explore Our Services <span>→</span></a><button class="button button-outline" id="overviewButton"><span class="play-icon">▶</span> Watch Overview</button></div>
+        <div class="hero-features"><div><span class="feature-icon blue">▣</span><span>Interactive<br>Content</span></div><div><span class="feature-icon pink">▷</span><span>Live<br>Lessons</span></div><div><span class="feature-icon blue">文</span><span>Language<br>Learning</span></div><div><span class="feature-icon pink">♧</span><span>Educational<br>Games</span></div></div>
+      </div>
+      <div class="hero-visual"><img id="heroImage" src="assets/hero.png" alt="Student exploring digital learning on a laptop"></div>
+      <div class="carousel-controls"><button id="slidePrev" aria-label="Previous slide">←</button><div class="slide-dots" id="slideDots"></div><button id="slideNext" aria-label="Next slide">→</button></div>
+    </section>
+    <section class="section services-section" id="services">
+      <div class="section-heading"><span></span><div><h2>Our Educational Solutions</h2><p>A complete suite of digital learning tools designed to make education more engaging,<br class="desktop-only"> accessible, and effective for everyone.</p></div><span></span></div>
+      <div class="service-grid">
+        <a class="service-card" href="https://book.ibook.ps/" target="_blank" rel="noreferrer"><img src="assets/book.png" alt="Interactive digital book"><div class="card-copy"><i class="service-icon pink">▱</i><h3>Interactive Books</h3><p>Rich, multimedia books that bring learning to life.</p><b>Explore <span>→</span></b></div></a>
+        <a class="service-card" href="https://emicrolearn.com/" target="_blank" rel="noreferrer"><img src="assets/language.png" alt="Language learning"><div class="card-copy"><i class="service-icon pink">文</i><h3>Language Learning</h3><p>Learn languages with interactive and practical content.</p><b>Explore <span>→</span></b></div></a>
+        <a class="service-card" href="https://livesessions.emicrolearn.com/" target="_blank" rel="noreferrer"><img src="assets/lessons.png" alt="Live lesson on a laptop"><div class="card-copy"><i class="service-icon blue">▷</i><h3>Live Virtual Lessons</h3><p>Join live, interactive lessons with expert educators.</p><b>Explore <span>→</span></b></div></a>
+        <a class="service-card" href="https://library.emicrolearn.com/" target="_blank" rel="noreferrer"><img src="assets/library.png" alt="Digital library"><div class="card-copy"><i class="service-icon blue">▤</i><h3>Digital Library</h3><p>A rich collection of e-books, audio, and educational resources.</p><b>Explore <span>→</span></b></div></a>
+        <a class="service-card" href="https://edugames24.com/" target="_blank" rel="noreferrer"><img src="assets/games.png" alt="Educational games"><div class="card-copy"><i class="service-icon blue">♧</i><h3>Educational Games</h3><p>Fun and educational games that build knowledge and essential skills.</p><b>Explore <span>→</span></b></div></a>
+      </div>
+    </section>
+    <section class="why-section section" id="why">
+      <div class="why-image"><img src="assets/student.png" alt="Student learning with a headset"></div>
+      <div class="why-copy"><span class="pink-label">Why EMicroLearn?</span><h2>A Smarter Way<br>to Learn</h2></div>
+      <div class="why-points"><div><i>♧</i><span>Engaging<br>&amp; Interactive</span></div><div><i>♙</i><span>For Students,<br>Teachers &amp; Schools</span></div><div><i>▣</i><span>Anytime,<br>Anywhere</span></div><div><i>♢</i><span>Safe &amp;<br>Reliable</span></div></div>
+    </section>
+    <section class="stats section"><div><i>♙</i><strong>10,000+</strong><span>Learners</span></div><div><i>♧</i><strong>500+</strong><span>Educational Resources</span></div><div><i>▷</i><strong>1,000+</strong><span>Live Lessons</span></div><div><i>♧</i><strong>60+</strong><span>Educational Games</span></div></section>
+    <section class="section partner-section" id="partners"><div class="section-heading"><span></span><h2>Our Partners</h2><span></span></div><div class="partner-track" id="partnerTrack"><div class="partner-logo amazon">aws</div><div class="partner-logo google"><b>●</b> Google Cloud</div><div class="partner-logo microsoft"><b>▦</b> Microsoft</div><div class="partner-logo adobe">A<span>Adobe</span></div><div class="partner-logo unity">◈ unity</div><div class="partner-logo opened">▣ OpenEd</div></div></section>
+    <section class="section articles-section" id="articles"><div class="articles-title"><div class="section-heading"><span></span><h2>Latest Articles &amp; Insights</h2><span></span></div><a href="https://emicrolearn.com/blog/" target="_blank" rel="noreferrer">View All Articles <b>→</b></a></div><div class="article-grid"><article class="article-card"><img src="assets/student.png" alt="Student using learning technology"><div><small>EdTech</small><h3>How Interactive Books Enhance Learning</h3><time>▢ &nbsp;Nov 18, 2026</time></div><a href="https://emicrolearn.com/blog/" aria-label="Read How Interactive Books Enhance Learning">↗</a></article><article class="article-card"><img src="assets/teacher.png" alt="Teacher in a live virtual lesson"><div><small>Online Learning</small><h3>The Value of Live Virtual Lessons</h3><time>▢ &nbsp;Nov 15, 2026</time></div><a href="https://emicrolearn.com/blog/" aria-label="Read The Value of Live Virtual Lessons">↗</a></article><article class="article-card"><img src="assets/learning.png" alt="Books and an idea light bulb"><div><small>Learning Strategies</small><h3>Effective Strategies for Language Learning</h3><time>▢ &nbsp;Nov 10, 2026</time></div><a href="https://emicrolearn.com/blog/" aria-label="Read Effective Strategies for Language Learning">↗</a></article></div></section>
+  </main>
+  <footer id="contact"><div class="footer-main"><div class="footer-about"><img src="assets/emicrolearn_logo_white.png" alt="EMicroLearn"><p>A global education technology platform providing innovative learning solutions for students, teachers, and educational institutions.</p><div class="socials"><a href="#contact" aria-label="Facebook">f</a><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="YouTube">▶</a><a href="#contact" aria-label="Instagram">◎</a><a href="#contact" aria-label="X">𝕏</a></div></div><div class="footer-links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#why">About Us</a><a href="#services">Services</a><a href="#articles">Articles</a><a href="#contact">Contact</a></div><div class="footer-links"><h3>Our Services</h3><a href="#services">Interactive Books</a><a href="#services">Language Learning</a><a href="#services">Live Virtual Lessons</a><a href="#services">Digital Library</a><a href="#services">Educational Games</a></div><div class="newsletter"><h3>✉ &nbsp;Subscribe to Our Newsletter</h3><p>Get the latest updates, new content, and educational resources from EMicroLearn.</p><form id="newsletterForm"><label class="sr-only" for="emailInput">Your email</label><input id="emailInput" type="email" placeholder="Enter your email" required><button type="submit">Subscribe</button></form><p class="form-message" id="formMessage" aria-live="polite"></p></div></div><div class="footer-bottom"><span>© 2026 EMicroLearn. All rights reserved.</span><span><a href="#contact">Privacy Policy</a> &nbsp; | &nbsp; <a href="#contact">Terms of Use</a></span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="overviewDialog"><button class="dialog-close" aria-label="Close overview">×</button><div class="dialog-play">▶</div><h2>Learn. Explore. Evolve.</h2><p>Discover a world of interactive books, live lessons, language learning, and educational games.</p><a class="button" href="#services">Explore our solutions →</a></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
